@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Royal Mehendi Art | Luxury Bridal Mehendi Artist</title>
+
+<meta name="description" content="Luxury Bridal Mehendi Artist for Weddings & Events. Book Now.">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/917029025520?text=Hello%20I%20want%20to%20book%20Mehendi" 
+   class="floating-wp" 
+   target="_blank">💬</a>
+
+<!-- HERO SECTION -->
+<header>
+  <div class="overlay"></div>
+  <div class="mandala top-left"></div>
+  <div class="mandala bottom-right"></div>
+
+  <div class="hero-content">
+    <h1>Royal Mehendi Art</h1>
+    <p>Luxury Bridal Mehendi Experience</p>
+
+    <div class="hero-buttons">
+      <a href="#booking" class="gold-btn">Book Appointment</a>
+      <a href="https://instagram.com/yourusername" target="_blank" class="insta-btn">Instagram</a>
+    </div>
+  </div>
+</header>
+
+<!-- PRICE SECTION -->
+<section class="pricing" id="pricing">
+  <h2 class="section-title">Luxury Packages</h2>
+  <div class="pricing-container">
+
+    <div class="price-card featured">
+      <h3>Bridal Royal Package</h3>
+      <p class="price">₹15,000 – ₹30,000</p>
+      <ul>
+        <li>Full Hand & Full Leg Design</li>
+        <li>Customized Bridal Concept</li>
+        <li>Premium Quality Henna</li>
+        <li>2 Complimentary Guest Designs</li>
+      </ul>
+      <a href="#booking" class="gold-btn">Book Now</a>
+    </div>
+
+    <div class="price-card">
+      <h3>Engagement Premium</h3>
+      <p class="price">₹5,000 – ₹12,000</p>
+      <ul>
+        <li>Full Hand Bridal Style</li>
+        <li>Intricate Arabic Patterns</li>
+        <li>High Stain Guarantee</li>
+      </ul>
+      <a href="#booking" class="gold-btn">Book Now</a>
+    </div>
+
+    <div class="price-card">
+      <h3>Festival Special</h3>
+      <p class="price">₹1,500 – ₹4,000</p>
+      <ul>
+        <li>Simple Elegant Designs</li>
+        <li>Quick Application</li>
+        <li>Perfect for Events</li>
+      </ul>
+      <a href="#booking" class="gold-btn">Book Now</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+<h2>Our Gallery</h2>
+<div class="grid">
+<img src="images/gallery1.jpg" alt="">
+<img src="images/gallery2.jpg" alt="">
+<img src="images/gallery3.jpg" alt="">
+<img src="images/gallery4.jpg" alt="">
+</div>
+</section>
+
+<!-- LOCATION -->
+<section class="location">
+<h2>Our Location</h2>
+<p>Ahmedpur, Birbhum, West Bengal</p>
+<iframe src="https://www.google.com/maps?q=Ahmedpur,Birbhum,West+Bengal&output=embed"
+width="100%" height="300"></iframe>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+<h2>Book Now</h2>
+<form id="bookingForm">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="date" id="date" required>
+
+<select id="service">
+<option>Bridal Royal</option>
+<option>Engagement Premium</option>
+<option>Festival Special</option>
+</select>
+
+<button type="submit" class="gold-btn">Send Booking</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 Royal Mehendi Art</p>
+</footer>
+
+<script>
+document.getElementById("bookingForm").addEventListener("submit", function(e){
+e.preventDefault();
+var name = document.getElementById("name").value;
+var date = document.getElementById("date").value;
+var service = document.getElementById("service").value;
+var message = `Hello, I want to book ${service} on ${date}. My name is ${name}`;
+window.open(`https://wa.me/917029025520?text=${encodeURIComponent(message)}`);
+});
+</script>
+
+</body>
+</html>
